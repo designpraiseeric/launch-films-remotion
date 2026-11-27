@@ -1,0 +1,811 @@
+{
+ "sr": 24000,
+ "total": 64.549,
+ "lines": [
+  {
+   "id": "a1",
+   "act": 1,
+   "text": "Every film begins as a decision about light.",
+   "start": 0.6,
+   "dur": 2.684,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.726
+    },
+    {
+     "w": "film",
+     "t": 1.001
+    },
+    {
+     "w": "begins",
+     "t": 1.301
+    },
+    {
+     "w": "as",
+     "t": 1.926
+    },
+    {
+     "w": "a",
+     "t": 2.046
+    },
+    {
+     "w": "decision",
+     "t": 2.101
+    },
+    {
+     "w": "about",
+     "t": 2.601
+    },
+    {
+     "w": "light.",
+     "t": 2.926
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "act": 1,
+   "text": "Where it falls.",
+   "start": 4.184,
+   "dur": 0.888,
+   "words": [
+    {
+     "w": "Where",
+     "t": 4.289
+    },
+    {
+     "w": "it",
+     "t": 4.439
+    },
+    {
+     "w": "falls.",
+     "t": 4.564
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "act": 1,
+   "text": "What it hides.",
+   "start": 5.422,
+   "dur": 0.867,
+   "words": [
+    {
+     "w": "What",
+     "t": 5.531
+    },
+    {
+     "w": "it",
+     "t": 5.656
+    },
+    {
+     "w": "hides.",
+     "t": 5.756
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "act": 1,
+   "text": "And what it says about the person standing in it.",
+   "start": 6.739,
+   "dur": 2.388,
+   "words": [
+    {
+     "w": "And",
+     "t": 6.837
+    },
+    {
+     "w": "what",
+     "t": 6.987
+    },
+    {
+     "w": "it",
+     "t": 7.137
+    },
+    {
+     "w": "says",
+     "t": 7.312
+    },
+    {
+     "w": "about",
+     "t": 7.637
+    },
+    {
+     "w": "the",
+     "t": 7.862
+    },
+    {
+     "w": "person",
+     "t": 7.962
+    },
+    {
+     "w": "standing",
+     "t": 8.387
+    },
+    {
+     "w": "in",
+     "t": 8.837
+    },
+    {
+     "w": "it.",
+     "t": 8.962
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "act": 1,
+   "text": "Lukuluku is a look lab for filmmakers.",
+   "start": 10.227,
+   "dur": 2.556,
+   "words": [
+    {
+     "w": "Lukuluku",
+     "t": 10.35
+    },
+    {
+     "w": "is",
+     "t": 11.25
+    },
+    {
+     "w": "a",
+     "t": 11.37
+    },
+    {
+     "w": "look",
+     "t": 11.45
+    },
+    {
+     "w": "lab",
+     "t": 11.675
+    },
+    {
+     "w": "for",
+     "t": 11.975
+    },
+    {
+     "w": "filmmakers.",
+     "t": 12.125
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "act": 1,
+   "text": "It shows you a look on real faces, before you shoot a single frame.",
+   "start": 13.183,
+   "dur": 4.08,
+   "words": [
+    {
+     "w": "It",
+     "t": 13.259
+    },
+    {
+     "w": "shows",
+     "t": 13.434
+    },
+    {
+     "w": "you",
+     "t": 13.709
+    },
+    {
+     "w": "a",
+     "t": 13.829
+    },
+    {
+     "w": "look",
+     "t": 13.959
+    },
+    {
+     "w": "on",
+     "t": 14.259
+    },
+    {
+     "w": "real",
+     "t": 14.434
+    },
+    {
+     "w": "faces,",
+     "t": 14.809
+    },
+    {
+     "w": "before",
+     "t": 15.684
+    },
+    {
+     "w": "you",
+     "t": 15.984
+    },
+    {
+     "w": "shoot",
+     "t": 16.159
+    },
+    {
+     "w": "a",
+     "t": 16.279
+    },
+    {
+     "w": "single",
+     "t": 16.484
+    },
+    {
+     "w": "frame.",
+     "t": 16.884
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "act": 2,
+   "text": "Every look is built from the choices you make on set.",
+   "start": 18.262,
+   "dur": 2.692,
+   "words": [
+    {
+     "w": "Every",
+     "t": 18.389
+    },
+    {
+     "w": "look",
+     "t": 18.689
+    },
+    {
+     "w": "is",
+     "t": 18.939
+    },
+    {
+     "w": "built",
+     "t": 19.089
+    },
+    {
+     "w": "from",
+     "t": 19.364
+    },
+    {
+     "w": "the",
+     "t": 19.514
+    },
+    {
+     "w": "choices",
+     "t": 19.614
+    },
+    {
+     "w": "you",
+     "t": 20.139
+    },
+    {
+     "w": "make",
+     "t": 20.239
+    },
+    {
+     "w": "on",
+     "t": 20.464
+    },
+    {
+     "w": "set.",
+     "t": 20.639
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "act": 2,
+   "text": "The light.",
+   "start": 21.404,
+   "dur": 0.707,
+   "words": [
+    {
+     "w": "The",
+     "t": 21.513
+    },
+    {
+     "w": "light.",
+     "t": 21.663
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "act": 2,
+   "text": "The lens.",
+   "start": 22.411,
+   "dur": 0.753,
+   "words": [
+    {
+     "w": "The",
+     "t": 22.523
+    },
+    {
+     "w": "lens.",
+     "t": 22.673
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "act": 2,
+   "text": "The air.",
+   "start": 23.464,
+   "dur": 0.665,
+   "words": [
+    {
+     "w": "The",
+     "t": 23.555
+    },
+    {
+     "w": "air.",
+     "t": 23.905
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "act": 2,
+   "text": "Those are rendered for real, in Blender. Hundreds of plates.",
+   "start": 24.629,
+   "dur": 3.676,
+   "words": [
+    {
+     "w": "Those",
+     "t": 24.752
+    },
+    {
+     "w": "are",
+     "t": 25.027
+    },
+    {
+     "w": "rendered",
+     "t": 25.177
+    },
+    {
+     "w": "for",
+     "t": 25.552
+    },
+    {
+     "w": "real,",
+     "t": 25.727
+    },
+    {
+     "w": "in",
+     "t": 26.272
+    },
+    {
+     "w": "Blender.",
+     "t": 26.422
+    },
+    {
+     "w": "Hundreds",
+     "t": 27.272
+    },
+    {
+     "w": "of",
+     "t": 27.722
+    },
+    {
+     "w": "plates.",
+     "t": 27.822
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "act": 2,
+   "text": "Then everything that happens after the camera.",
+   "start": 28.905,
+   "dur": 2.342,
+   "words": [
+    {
+     "w": "Then",
+     "t": 29.002
+    },
+    {
+     "w": "everything",
+     "t": 29.302
+    },
+    {
+     "w": "that",
+     "t": 29.777
+    },
+    {
+     "w": "happens",
+     "t": 29.927
+    },
+    {
+     "w": "after",
+     "t": 30.527
+    },
+    {
+     "w": "the",
+     "t": 30.752
+    },
+    {
+     "w": "camera.",
+     "t": 30.852
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "act": 2,
+   "text": "Vintage glass. Mist. Print film colour. Thirty five millimetre grain.",
+   "start": 31.497,
+   "dur": 4.866,
+   "words": [
+    {
+     "w": "Vintage",
+     "t": 31.62
+    },
+    {
+     "w": "glass.",
+     "t": 32.02
+    },
+    {
+     "w": "Mist.",
+     "t": 32.865
+    },
+    {
+     "w": "Print",
+     "t": 33.565
+    },
+    {
+     "w": "film",
+     "t": 33.79
+    },
+    {
+     "w": "colour.",
+     "t": 34.09
+    },
+    {
+     "w": "Thirty",
+     "t": 34.815
+    },
+    {
+     "w": "five",
+     "t": 35.14
+    },
+    {
+     "w": "millimetre",
+     "t": 35.465
+    },
+    {
+     "w": "grain.",
+     "t": 35.89
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "act": 2,
+   "text": "Seventeen colour sciences.",
+   "start": 36.963,
+   "dur": 1.641,
+   "words": [
+    {
+     "w": "Seventeen",
+     "t": 37.086
+    },
+    {
+     "w": "colour",
+     "t": 37.636
+    },
+    {
+     "w": "sciences.",
+     "t": 37.961
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "act": 2,
+   "text": "Eleven film and video stocks, from sixty five millimetre to VHS.",
+   "start": 38.904,
+   "dur": 4.459,
+   "words": [
+    {
+     "w": "Eleven",
+     "t": 38.98
+    },
+    {
+     "w": "film",
+     "t": 39.455
+    },
+    {
+     "w": "and",
+     "t": 39.805
+    },
+    {
+     "w": "video",
+     "t": 39.93
+    },
+    {
+     "w": "stocks,",
+     "t": 40.28
+    },
+    {
+     "w": "from",
+     "t": 41.13
+    },
+    {
+     "w": "sixty",
+     "t": 41.355
+    },
+    {
+     "w": "five",
+     "t": 41.73
+    },
+    {
+     "w": "millimetre",
+     "t": 42.055
+    },
+    {
+     "w": "to",
+     "t": 42.555
+    },
+    {
+     "w": "VHS.",
+     "t": 42.68
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "act": 2,
+   "text": "Then grade it yourself, like a colourist would.",
+   "start": 43.963,
+   "dur": 2.606,
+   "words": [
+    {
+     "w": "Then",
+     "t": 44.061
+    },
+    {
+     "w": "grade",
+     "t": 44.336
+    },
+    {
+     "w": "it",
+     "t": 44.586
+    },
+    {
+     "w": "yourself,",
+     "t": 44.661
+    },
+    {
+     "w": "like",
+     "t": 45.436
+    },
+    {
+     "w": "a",
+     "t": 45.556
+    },
+    {
+     "w": "colourist",
+     "t": 45.711
+    },
+    {
+     "w": "would.",
+     "t": 46.236
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "act": 3,
+   "text": "Every look gets a code you can say out loud.",
+   "start": 47.569,
+   "dur": 2.465,
+   "words": [
+    {
+     "w": "Every",
+     "t": 47.695
+    },
+    {
+     "w": "look",
+     "t": 47.97
+    },
+    {
+     "w": "gets",
+     "t": 48.32
+    },
+    {
+     "w": "a",
+     "t": 48.44
+    },
+    {
+     "w": "code",
+     "t": 48.62
+    },
+    {
+     "w": "you",
+     "t": 48.895
+    },
+    {
+     "w": "can",
+     "t": 48.995
+    },
+    {
+     "w": "say",
+     "t": 49.145
+    },
+    {
+     "w": "out",
+     "t": 49.445
+    },
+    {
+     "w": "loud.",
+     "t": 49.62
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "act": 3,
+   "text": "Hand it to your colourist as a LUT,",
+   "start": 50.534,
+   "dur": 1.84,
+   "words": [
+    {
+     "w": "Hand",
+     "t": 50.653
+    },
+    {
+     "w": "it",
+     "t": 50.903
+    },
+    {
+     "w": "to",
+     "t": 51.003
+    },
+    {
+     "w": "your",
+     "t": 51.078
+    },
+    {
+     "w": "colourist",
+     "t": 51.203
+    },
+    {
+     "w": "as",
+     "t": 51.828
+    },
+    {
+     "w": "a",
+     "t": 51.948
+    },
+    {
+     "w": "LUT,",
+     "t": 52.028
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "act": 3,
+   "text": "or to an AI model as a prompt.",
+   "start": 52.675,
+   "dur": 2.108,
+   "words": [
+    {
+     "w": "or",
+     "t": 52.797
+    },
+    {
+     "w": "to",
+     "t": 52.997
+    },
+    {
+     "w": "an",
+     "t": 53.122
+    },
+    {
+     "w": "AI",
+     "t": 53.322
+    },
+    {
+     "w": "model",
+     "t": 53.697
+    },
+    {
+     "w": "as",
+     "t": 54.122
+    },
+    {
+     "w": "a",
+     "t": 54.242
+    },
+    {
+     "w": "prompt.",
+     "t": 54.297
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "act": 3,
+   "text": "Same face. Same light. Every film you can imagine.",
+   "start": 55.683,
+   "dur": 3.571,
+   "words": [
+    {
+     "w": "Same",
+     "t": 55.805
+    },
+    {
+     "w": "face.",
+     "t": 56.13
+    },
+    {
+     "w": "Same",
+     "t": 56.95
+    },
+    {
+     "w": "light.",
+     "t": 57.25
+    },
+    {
+     "w": "Every",
+     "t": 57.975
+    },
+    {
+     "w": "film",
+     "t": 58.25
+    },
+    {
+     "w": "you",
+     "t": 58.475
+    },
+    {
+     "w": "can",
+     "t": 58.575
+    },
+    {
+     "w": "imagine.",
+     "t": 58.675
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "act": 3,
+   "text": "Lukuluku. Free on the web, and on Android.",
+   "start": 60.153,
+   "dur": 2.796,
+   "words": [
+    {
+     "w": "Lukuluku.",
+     "t": 60.276
+    },
+    {
+     "w": "Free",
+     "t": 61.261
+    },
+    {
+     "w": "on",
+     "t": 61.486
+    },
+    {
+     "w": "the",
+     "t": 61.586
+    },
+    {
+     "w": "web,",
+     "t": 61.686
+    },
+    {
+     "w": "and",
+     "t": 62.166
+    },
+    {
+     "w": "on",
+     "t": 62.316
+    },
+    {
+     "w": "Android.",
+     "t": 62.491
+    }
+   ]
+  }
+ ]
+}

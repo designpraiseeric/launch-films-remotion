@@ -1,0 +1,2856 @@
+{
+ "total": 156.034,
+ "lines": [
+  {
+   "id": "c1",
+   "text": "Every color on screen is a decision. Most of us make it by instinct.",
+   "start": 1.0,
+   "end": 5.928,
+   "words": [
+    {
+     "w": "Every",
+     "t": 1.24
+    },
+    {
+     "w": "color",
+     "t": 1.48
+    },
+    {
+     "w": "on",
+     "t": 1.8
+    },
+    {
+     "w": "screen",
+     "t": 2.04
+    },
+    {
+     "w": "is",
+     "t": 2.36
+    },
+    {
+     "w": "a",
+     "t": 2.6
+    },
+    {
+     "w": "decision.",
+     "t": 2.92
+    },
+    {
+     "w": "Most",
+     "t": 4.04
+    },
+    {
+     "w": "of",
+     "t": 4.44
+    },
+    {
+     "w": "us",
+     "t": 4.6
+    },
+    {
+     "w": "make",
+     "t": 4.84
+    },
+    {
+     "w": "it",
+     "t": 5.08
+    },
+    {
+     "w": "by",
+     "t": 5.24
+    },
+    {
+     "w": "instinct.",
+     "t": 5.4
+    }
+   ],
+   "hyp": [
+    {
+     "w": "every",
+     "t": 1.24
+    },
+    {
+     "w": "color",
+     "t": 1.48
+    },
+    {
+     "w": "on",
+     "t": 1.8
+    },
+    {
+     "w": "screen",
+     "t": 2.04
+    },
+    {
+     "w": "is",
+     "t": 2.36
+    },
+    {
+     "w": "a",
+     "t": 2.6
+    },
+    {
+     "w": "decision.",
+     "t": 2.92
+    },
+    {
+     "w": "Most",
+     "t": 4.04
+    },
+    {
+     "w": "of",
+     "t": 4.44
+    },
+    {
+     "w": "us",
+     "t": 4.6
+    },
+    {
+     "w": "make",
+     "t": 4.84
+    },
+    {
+     "w": "it",
+     "t": 5.08
+    },
+    {
+     "w": "by",
+     "t": 5.24
+    },
+    {
+     "w": "instinct.",
+     "t": 5.4
+    }
+   ],
+   "asr": "every color on screen is a decision. Most of us make it by instinct.",
+   "acc": 1.0,
+   "take": "r"
+  },
+  {
+   "id": "c2",
+   "text": "Colored Lens turns that instinct into a working language.",
+   "start": 6.928,
+   "end": 10.989,
+   "words": [
+    {
+     "w": "Colored",
+     "t": 7.248
+    },
+    {
+     "w": "Lens",
+     "t": 7.648
+    },
+    {
+     "w": "turns",
+     "t": 8.288
+    },
+    {
+     "w": "that",
+     "t": 8.848
+    },
+    {
+     "w": "instinct",
+     "t": 9.088
+    },
+    {
+     "w": "into",
+     "t": 9.648
+    },
+    {
+     "w": "a",
+     "t": 9.808
+    },
+    {
+     "w": "working",
+     "t": 10.048
+    },
+    {
+     "w": "language.",
+     "t": 10.368
+    }
+   ],
+   "hyp": [
+    {
+     "w": "coloured",
+     "t": 7.248
+    },
+    {
+     "w": "lens",
+     "t": 7.648
+    },
+    {
+     "w": "turns",
+     "t": 8.288
+    },
+    {
+     "w": "that",
+     "t": 8.848
+    },
+    {
+     "w": "instinct",
+     "t": 9.088
+    },
+    {
+     "w": "into",
+     "t": 9.648
+    },
+    {
+     "w": "a",
+     "t": 9.808
+    },
+    {
+     "w": "working",
+     "t": 10.048
+    },
+    {
+     "w": "language.",
+     "t": 10.368
+    }
+   ],
+   "asr": "coloured lens turns that instinct into a working language.",
+   "acc": 0.889,
+   "take": "r"
+  },
+  {
+   "id": "c3",
+   "text": "Thirteen hues, and what they do to an audience. Ten palette structures. Twelve ways color carries a story. Twenty-two cinematographers and auteurs, the film processes behind classic looks, and a whole section on lighting and exposing dark skin well.",
+   "start": 11.889,
+   "end": 31.292,
+   "words": [
+    {
+     "w": "Thirteen",
+     "t": 12.129
+    },
+    {
+     "w": "hues",
+     "t": 12.529
+    },
+    {
+     "w": "and",
+     "t": 13.569
+    },
+    {
+     "w": "what",
+     "t": 13.809
+    },
+    {
+     "w": "they",
+     "t": 14.129
+    },
+    {
+     "w": "do",
+     "t": 14.289
+    },
+    {
+     "w": "to",
+     "t": 14.449
+    },
+    {
+     "w": "an",
+     "t": 14.609
+    },
+    {
+     "w": "audience.",
+     "t": 14.769
+    },
+    {
+     "w": "Ten",
+     "t": 15.569
+    },
+    {
+     "w": "palette",
+     "t": 15.809
+    },
+    {
+     "w": "structures.",
+     "t": 16.289
+    },
+    {
+     "w": "Twelve",
+     "t": 17.089
+    },
+    {
+     "w": "ways",
+     "t": 17.489
+    },
+    {
+     "w": "color",
+     "t": 17.889
+    },
+    {
+     "w": "carries",
+     "t": 18.369
+    },
+    {
+     "w": "a",
+     "t": 18.849
+    },
+    {
+     "w": "story.",
+     "t": 19.089
+    },
+    {
+     "w": "Twenty-two",
+     "t": 19.889
+    },
+    {
+     "w": "cinematographers",
+     "t": 20.689
+    },
+    {
+     "w": "and",
+     "t": 21.649
+    },
+    {
+     "w": "auteurs",
+     "t": 22.289
+    },
+    {
+     "w": "the",
+     "t": 22.929
+    },
+    {
+     "w": "film",
+     "t": 23.089
+    },
+    {
+     "w": "processes",
+     "t": 23.569
+    },
+    {
+     "w": "behind",
+     "t": 24.369
+    },
+    {
+     "w": "classic",
+     "t": 24.929
+    },
+    {
+     "w": "looks",
+     "t": 25.489
+    },
+    {
+     "w": "and",
+     "t": 26.849
+    },
+    {
+     "w": "a",
+     "t": 27.089
+    },
+    {
+     "w": "whole",
+     "t": 27.249
+    },
+    {
+     "w": "section",
+     "t": 27.649
+    },
+    {
+     "w": "on",
+     "t": 28.129
+    },
+    {
+     "w": "lighting",
+     "t": 28.369
+    },
+    {
+     "w": "and",
+     "t": 28.849
+    },
+    {
+     "w": "exposing",
+     "t": 29.089
+    },
+    {
+     "w": "dark",
+     "t": 29.809
+    },
+    {
+     "w": "skin",
+     "t": 30.369
+    },
+    {
+     "w": "well.",
+     "t": 30.849
+    }
+   ],
+   "hyp": [
+    {
+     "w": "thirteen",
+     "t": 12.129
+    },
+    {
+     "w": "hues",
+     "t": 12.529
+    },
+    {
+     "w": "and",
+     "t": 13.569
+    },
+    {
+     "w": "what",
+     "t": 13.809
+    },
+    {
+     "w": "they",
+     "t": 14.129
+    },
+    {
+     "w": "do",
+     "t": 14.289
+    },
+    {
+     "w": "to",
+     "t": 14.449
+    },
+    {
+     "w": "an",
+     "t": 14.609
+    },
+    {
+     "w": "audience,",
+     "t": 14.769
+    },
+    {
+     "w": "ten",
+     "t": 15.569
+    },
+    {
+     "w": "palette",
+     "t": 15.809
+    },
+    {
+     "w": "structures,",
+     "t": 16.289
+    },
+    {
+     "w": "twelve",
+     "t": 17.089
+    },
+    {
+     "w": "ways",
+     "t": 17.489
+    },
+    {
+     "w": "color,",
+     "t": 17.889
+    },
+    {
+     "w": "carries",
+     "t": 18.369
+    },
+    {
+     "w": "a",
+     "t": 18.849
+    },
+    {
+     "w": "story,",
+     "t": 19.089
+    },
+    {
+     "w": "twenty",
+     "t": 19.889
+    },
+    {
+     "w": "two",
+     "t": 20.369
+    },
+    {
+     "w": "cinematographers",
+     "t": 20.689
+    },
+    {
+     "w": "on",
+     "t": 21.649
+    },
+    {
+     "w": "a",
+     "t": 21.809
+    },
+    {
+     "w": "tours,",
+     "t": 22.049
+    },
+    {
+     "w": "the",
+     "t": 22.929
+    },
+    {
+     "w": "film",
+     "t": 23.089
+    },
+    {
+     "w": "processes",
+     "t": 23.569
+    },
+    {
+     "w": "behind",
+     "t": 24.369
+    },
+    {
+     "w": "a",
+     "t": 24.769
+    },
+    {
+     "w": "classic",
+     "t": 24.929
+    },
+    {
+     "w": "looks,",
+     "t": 25.489
+    },
+    {
+     "w": "and",
+     "t": 26.849
+    },
+    {
+     "w": "a",
+     "t": 27.089
+    },
+    {
+     "w": "whole",
+     "t": 27.249
+    },
+    {
+     "w": "section",
+     "t": 27.649
+    },
+    {
+     "w": "on",
+     "t": 28.129
+    },
+    {
+     "w": "lighting",
+     "t": 28.369
+    },
+    {
+     "w": "and",
+     "t": 28.849
+    },
+    {
+     "w": "exposing",
+     "t": 29.089
+    },
+    {
+     "w": "dark",
+     "t": 29.809
+    },
+    {
+     "w": "skin",
+     "t": 30.369
+    },
+    {
+     "w": "well.",
+     "t": 30.849
+    }
+   ],
+   "asr": "thirteen hues and what they do to an audience, ten palette structures, twelve ways color, carries a story, twenty two cinematographers on a tours, the film processes behind a classic looks, and a whole section on lighting and exposing dark skin well.",
+   "acc": 0.927,
+   "take": "r"
+  },
+  {
+   "id": "c4",
+   "text": "And it's grounded here. Every color is staged in Nigerian worlds: the village, the Lagos street, the family home, the elite parlour, the place of worship, with a recurring cast you'll come to know.",
+   "start": 32.092,
+   "end": 47.536,
+   "words": [
+    {
+     "w": "And",
+     "t": 32.332
+    },
+    {
+     "w": "it's",
+     "t": 32.572
+    },
+    {
+     "w": "grounded",
+     "t": 32.812
+    },
+    {
+     "w": "here.",
+     "t": 33.532
+    },
+    {
+     "w": "Every",
+     "t": 34.332
+    },
+    {
+     "w": "color",
+     "t": 34.652
+    },
+    {
+     "w": "is",
+     "t": 35.132
+    },
+    {
+     "w": "staged",
+     "t": 35.292
+    },
+    {
+     "w": "in",
+     "t": 35.852
+    },
+    {
+     "w": "Nigerian",
+     "t": 36.092
+    },
+    {
+     "w": "worlds",
+     "t": 37.052
+    },
+    {
+     "w": "the",
+     "t": 38.012
+    },
+    {
+     "w": "village",
+     "t": 38.172
+    },
+    {
+     "w": "the",
+     "t": 38.972
+    },
+    {
+     "w": "Lagos",
+     "t": 39.132
+    },
+    {
+     "w": "street",
+     "t": 39.932
+    },
+    {
+     "w": "the",
+     "t": 40.652
+    },
+    {
+     "w": "family",
+     "t": 40.812
+    },
+    {
+     "w": "home",
+     "t": 41.292
+    },
+    {
+     "w": "the",
+     "t": 42.172
+    },
+    {
+     "w": "elite",
+     "t": 42.332
+    },
+    {
+     "w": "parlour",
+     "t": 42.972
+    },
+    {
+     "w": "the",
+     "t": 44.012
+    },
+    {
+     "w": "place",
+     "t": 44.252
+    },
+    {
+     "w": "of",
+     "t": 44.572
+    },
+    {
+     "w": "worship",
+     "t": 44.732
+    },
+    {
+     "w": "with",
+     "t": 45.452
+    },
+    {
+     "w": "a",
+     "t": 45.612
+    },
+    {
+     "w": "recurring",
+     "t": 45.852
+    },
+    {
+     "w": "cast",
+     "t": 46.252
+    },
+    {
+     "w": "you'll",
+     "t": 46.572
+    },
+    {
+     "w": "come",
+     "t": 46.812
+    },
+    {
+     "w": "to",
+     "t": 46.972
+    },
+    {
+     "w": "know.",
+     "t": 47.132
+    }
+   ],
+   "hyp": [
+    {
+     "w": "And",
+     "t": 32.332
+    },
+    {
+     "w": "it's",
+     "t": 32.572
+    },
+    {
+     "w": "grounded",
+     "t": 32.812
+    },
+    {
+     "w": "here.",
+     "t": 33.532
+    },
+    {
+     "w": "Every",
+     "t": 34.332
+    },
+    {
+     "w": "color",
+     "t": 34.652
+    },
+    {
+     "w": "is",
+     "t": 35.132
+    },
+    {
+     "w": "staged",
+     "t": 35.292
+    },
+    {
+     "w": "in",
+     "t": 35.852
+    },
+    {
+     "w": "Nigerian",
+     "t": 36.092
+    },
+    {
+     "w": "worlds,",
+     "t": 37.052
+    },
+    {
+     "w": "the",
+     "t": 38.012
+    },
+    {
+     "w": "village,",
+     "t": 38.172
+    },
+    {
+     "w": "the",
+     "t": 38.972
+    },
+    {
+     "w": "Lagos",
+     "t": 39.132
+    },
+    {
+     "w": "Street,",
+     "t": 39.932
+    },
+    {
+     "w": "the",
+     "t": 40.652
+    },
+    {
+     "w": "family",
+     "t": 40.812
+    },
+    {
+     "w": "home,",
+     "t": 41.292
+    },
+    {
+     "w": "the",
+     "t": 42.172
+    },
+    {
+     "w": "elite",
+     "t": 42.332
+    },
+    {
+     "w": "parlour,",
+     "t": 42.972
+    },
+    {
+     "w": "the",
+     "t": 44.012
+    },
+    {
+     "w": "place",
+     "t": 44.252
+    },
+    {
+     "w": "of",
+     "t": 44.572
+    },
+    {
+     "w": "worship.",
+     "t": 44.732
+    },
+    {
+     "w": "With",
+     "t": 45.452
+    },
+    {
+     "w": "our",
+     "t": 45.612
+    },
+    {
+     "w": "recurring",
+     "t": 45.852
+    },
+    {
+     "w": "cast",
+     "t": 46.252
+    },
+    {
+     "w": "you'll",
+     "t": 46.572
+    },
+    {
+     "w": "come",
+     "t": 46.812
+    },
+    {
+     "w": "to",
+     "t": 46.972
+    },
+    {
+     "w": "know.",
+     "t": 47.132
+    }
+   ],
+   "asr": "And it's grounded here. Every color is staged in Nigerian worlds, the village, the Lagos Street, the family home, the elite parlour, the place of worship. With our recurring cast you'll come to know.",
+   "acc": 0.971,
+   "take": "r"
+  },
+  {
+   "id": "c5",
+   "text": "One red gay-lay, nine frames. See how shot size and angle change what a color means.",
+   "start": 48.336,
+   "end": 54.896,
+   "words": [
+    {
+     "w": "One",
+     "t": 48.576
+    },
+    {
+     "w": "red",
+     "t": 48.816
+    },
+    {
+     "w": "gay-lay",
+     "t": 49.136
+    },
+    {
+     "w": "nine",
+     "t": 49.936
+    },
+    {
+     "w": "frames.",
+     "t": 50.176
+    },
+    {
+     "w": "See",
+     "t": 51.216
+    },
+    {
+     "w": "how",
+     "t": 51.536
+    },
+    {
+     "w": "shot",
+     "t": 51.776
+    },
+    {
+     "w": "size",
+     "t": 52.176
+    },
+    {
+     "w": "and",
+     "t": 52.496
+    },
+    {
+     "w": "angle",
+     "t": 52.656
+    },
+    {
+     "w": "change",
+     "t": 53.056
+    },
+    {
+     "w": "what",
+     "t": 53.536
+    },
+    {
+     "w": "a",
+     "t": 53.696
+    },
+    {
+     "w": "color",
+     "t": 53.936
+    },
+    {
+     "w": "means.",
+     "t": 54.336
+    }
+   ],
+   "hyp": [
+    {
+     "w": "One",
+     "t": 48.576
+    },
+    {
+     "w": "red",
+     "t": 48.816
+    },
+    {
+     "w": "gale",
+     "t": 49.136
+    },
+    {
+     "w": "nine",
+     "t": 49.936
+    },
+    {
+     "w": "frames.",
+     "t": 50.176
+    },
+    {
+     "w": "See",
+     "t": 51.216
+    },
+    {
+     "w": "how",
+     "t": 51.536
+    },
+    {
+     "w": "shot",
+     "t": 51.776
+    },
+    {
+     "w": "size",
+     "t": 52.176
+    },
+    {
+     "w": "and",
+     "t": 52.496
+    },
+    {
+     "w": "angle",
+     "t": 52.656
+    },
+    {
+     "w": "change",
+     "t": 53.056
+    },
+    {
+     "w": "what",
+     "t": 53.536
+    },
+    {
+     "w": "I",
+     "t": 53.696
+    },
+    {
+     "w": "color",
+     "t": 53.936
+    },
+    {
+     "w": "means.",
+     "t": 54.336
+    }
+   ],
+   "asr": "One red gale nine frames. See how shot size and angle change what I color means.",
+   "acc": 0.848,
+   "take": "b"
+  },
+  {
+   "id": "c6",
+   "text": "A hundred and forty-one films are referenced. Each tile is an AI re-enactment of the scene's light and palette, restaged with original Nigerian characters. Hover to look closer; click through to the real frames on FILMGRAB.",
+   "start": 55.796,
+   "end": 71.587,
+   "words": [
+    {
+     "w": "A",
+     "t": 56.116
+    },
+    {
+     "w": "hundred",
+     "t": 56.436
+    },
+    {
+     "w": "and",
+     "t": 56.836
+    },
+    {
+     "w": "forty-one",
+     "t": 56.916
+    },
+    {
+     "w": "films",
+     "t": 57.396
+    },
+    {
+     "w": "are",
+     "t": 57.876
+    },
+    {
+     "w": "referenced.",
+     "t": 58.116
+    },
+    {
+     "w": "Each",
+     "t": 58.996
+    },
+    {
+     "w": "tile",
+     "t": 59.236
+    },
+    {
+     "w": "is",
+     "t": 59.716
+    },
+    {
+     "w": "an",
+     "t": 59.956
+    },
+    {
+     "w": "AI",
+     "t": 60.116
+    },
+    {
+     "w": "re-enactment",
+     "t": 61.156
+    },
+    {
+     "w": "of",
+     "t": 61.956
+    },
+    {
+     "w": "the",
+     "t": 62.116
+    },
+    {
+     "w": "scene's",
+     "t": 62.196
+    },
+    {
+     "w": "light",
+     "t": 62.676
+    },
+    {
+     "w": "and",
+     "t": 62.996
+    },
+    {
+     "w": "palette",
+     "t": 63.236
+    },
+    {
+     "w": "restaged",
+     "t": 64.436
+    },
+    {
+     "w": "with",
+     "t": 65.236
+    },
+    {
+     "w": "original",
+     "t": 65.396
+    },
+    {
+     "w": "Nigerian",
+     "t": 65.876
+    },
+    {
+     "w": "characters.",
+     "t": 66.516
+    },
+    {
+     "w": "Hover",
+     "t": 67.236
+    },
+    {
+     "w": "to",
+     "t": 67.636
+    },
+    {
+     "w": "look",
+     "t": 67.796
+    },
+    {
+     "w": "closer",
+     "t": 67.956
+    },
+    {
+     "w": "click",
+     "t": 68.916
+    },
+    {
+     "w": "through",
+     "t": 69.316
+    },
+    {
+     "w": "to",
+     "t": 69.556
+    },
+    {
+     "w": "the",
+     "t": 69.716
+    },
+    {
+     "w": "real",
+     "t": 69.876
+    },
+    {
+     "w": "frames",
+     "t": 70.196
+    },
+    {
+     "w": "on",
+     "t": 70.596
+    },
+    {
+     "w": "FILMGRAB.",
+     "t": 70.756
+    }
+   ],
+   "hyp": [
+    {
+     "w": "Hundred",
+     "t": 56.436
+    },
+    {
+     "w": "and",
+     "t": 56.836
+    },
+    {
+     "w": "forty-one",
+     "t": 56.916
+    },
+    {
+     "w": "films",
+     "t": 57.396
+    },
+    {
+     "w": "are",
+     "t": 57.876
+    },
+    {
+     "w": "referenced.",
+     "t": 58.116
+    },
+    {
+     "w": "Each",
+     "t": 58.996
+    },
+    {
+     "w": "tile",
+     "t": 59.236
+    },
+    {
+     "w": "is",
+     "t": 59.716
+    },
+    {
+     "w": "an",
+     "t": 59.956
+    },
+    {
+     "w": "AI",
+     "t": 60.116
+    },
+    {
+     "w": "enactment",
+     "t": 61.156
+    },
+    {
+     "w": "of",
+     "t": 61.956
+    },
+    {
+     "w": "the",
+     "t": 62.116
+    },
+    {
+     "w": "scenes",
+     "t": 62.196
+    },
+    {
+     "w": "light",
+     "t": 62.676
+    },
+    {
+     "w": "and",
+     "t": 62.996
+    },
+    {
+     "w": "palette,",
+     "t": 63.236
+    },
+    {
+     "w": "restaged",
+     "t": 64.436
+    },
+    {
+     "w": "with",
+     "t": 65.236
+    },
+    {
+     "w": "original",
+     "t": 65.396
+    },
+    {
+     "w": "Nigerian",
+     "t": 65.876
+    },
+    {
+     "w": "characters.",
+     "t": 66.516
+    },
+    {
+     "w": "Hover",
+     "t": 67.236
+    },
+    {
+     "w": "to",
+     "t": 67.636
+    },
+    {
+     "w": "look",
+     "t": 67.796
+    },
+    {
+     "w": "closer,",
+     "t": 67.956
+    },
+    {
+     "w": "click",
+     "t": 68.916
+    },
+    {
+     "w": "through",
+     "t": 69.316
+    },
+    {
+     "w": "to",
+     "t": 69.556
+    },
+    {
+     "w": "the",
+     "t": 69.716
+    },
+    {
+     "w": "real",
+     "t": 69.876
+    },
+    {
+     "w": "frames",
+     "t": 70.196
+    },
+    {
+     "w": "on",
+     "t": 70.596
+    },
+    {
+     "w": "Film",
+     "t": 70.756
+    },
+    {
+     "w": "Grab.",
+     "t": 71.076
+    }
+   ],
+   "asr": "Hundred and forty-one films are referenced. Each tile is an AI enactment of the scenes light and palette, restaged with original Nigerian characters. Hover to look closer, click through to the real frames on Film Grab.",
+   "acc": 0.907,
+   "take": "a"
+  },
+  {
+   "id": "c7",
+   "text": "Every example comes with readings: what the choice implies, and the other ways an audience might take it.",
+   "start": 72.387,
+   "end": 80.259,
+   "words": [
+    {
+     "w": "Every",
+     "t": 72.707
+    },
+    {
+     "w": "example",
+     "t": 73.107
+    },
+    {
+     "w": "comes",
+     "t": 73.667
+    },
+    {
+     "w": "with",
+     "t": 74.147
+    },
+    {
+     "w": "readings",
+     "t": 74.467
+    },
+    {
+     "w": "what",
+     "t": 75.667
+    },
+    {
+     "w": "the",
+     "t": 75.907
+    },
+    {
+     "w": "choice",
+     "t": 76.067
+    },
+    {
+     "w": "implies",
+     "t": 76.707
+    },
+    {
+     "w": "and",
+     "t": 77.907
+    },
+    {
+     "w": "the",
+     "t": 78.147
+    },
+    {
+     "w": "other",
+     "t": 78.307
+    },
+    {
+     "w": "ways",
+     "t": 78.547
+    },
+    {
+     "w": "an",
+     "t": 78.867
+    },
+    {
+     "w": "audience",
+     "t": 79.027
+    },
+    {
+     "w": "might",
+     "t": 79.507
+    },
+    {
+     "w": "take",
+     "t": 79.747
+    },
+    {
+     "w": "it.",
+     "t": 79.987
+    }
+   ],
+   "hyp": [
+    {
+     "w": "Every",
+     "t": 72.707
+    },
+    {
+     "w": "example",
+     "t": 73.107
+    },
+    {
+     "w": "comes",
+     "t": 73.667
+    },
+    {
+     "w": "with",
+     "t": 74.147
+    },
+    {
+     "w": "readings,",
+     "t": 74.467
+    },
+    {
+     "w": "what",
+     "t": 75.667
+    },
+    {
+     "w": "the",
+     "t": 75.907
+    },
+    {
+     "w": "choice",
+     "t": 76.067
+    },
+    {
+     "w": "implies,",
+     "t": 76.707
+    },
+    {
+     "w": "and",
+     "t": 77.907
+    },
+    {
+     "w": "the",
+     "t": 78.147
+    },
+    {
+     "w": "other",
+     "t": 78.307
+    },
+    {
+     "w": "ways",
+     "t": 78.547
+    },
+    {
+     "w": "an",
+     "t": 78.867
+    },
+    {
+     "w": "audience",
+     "t": 79.027
+    },
+    {
+     "w": "might",
+     "t": 79.507
+    },
+    {
+     "w": "take",
+     "t": 79.747
+    },
+    {
+     "w": "it.",
+     "t": 79.987
+    }
+   ],
+   "asr": "Every example comes with readings, what the choice implies, and the other ways an audience might take it.",
+   "acc": 1.0,
+   "take": "r"
+  },
+  {
+   "id": "c8",
+   "text": "Here's how to use it on a project. Start with the feeling your scene needs, or a film you admire, and filter for it. Open the hue, read the craft notes, and click any swatch to copy its hex code into your grade, or your design deck. Then check the palette structure and the narrative devices, so the color has somewhere to go across the film.",
+   "start": 81.459,
+   "end": 108.023,
+   "words": [
+    {
+     "w": "Here's",
+     "t": 82.019
+    },
+    {
+     "w": "how",
+     "t": 82.419
+    },
+    {
+     "w": "to",
+     "t": 82.579
+    },
+    {
+     "w": "use",
+     "t": 82.739
+    },
+    {
+     "w": "it",
+     "t": 82.979
+    },
+    {
+     "w": "on",
+     "t": 83.219
+    },
+    {
+     "w": "a",
+     "t": 83.459
+    },
+    {
+     "w": "project.",
+     "t": 83.619
+    },
+    {
+     "w": "Start",
+     "t": 84.739
+    },
+    {
+     "w": "with",
+     "t": 85.059
+    },
+    {
+     "w": "the",
+     "t": 85.299
+    },
+    {
+     "w": "feeling",
+     "t": 85.459
+    },
+    {
+     "w": "your",
+     "t": 85.859
+    },
+    {
+     "w": "scene",
+     "t": 86.179
+    },
+    {
+     "w": "needs",
+     "t": 86.739
+    },
+    {
+     "w": "or",
+     "t": 87.619
+    },
+    {
+     "w": "a",
+     "t": 87.859
+    },
+    {
+     "w": "film",
+     "t": 88.019
+    },
+    {
+     "w": "you",
+     "t": 88.419
+    },
+    {
+     "w": "admire",
+     "t": 88.579
+    },
+    {
+     "w": "and",
+     "t": 89.299
+    },
+    {
+     "w": "filter",
+     "t": 89.539
+    },
+    {
+     "w": "for",
+     "t": 90.019
+    },
+    {
+     "w": "it.",
+     "t": 90.179
+    },
+    {
+     "w": "Open",
+     "t": 90.579
+    },
+    {
+     "w": "the",
+     "t": 90.899
+    },
+    {
+     "w": "hue",
+     "t": 91.139
+    },
+    {
+     "w": "read",
+     "t": 92.179
+    },
+    {
+     "w": "the",
+     "t": 92.499
+    },
+    {
+     "w": "craft",
+     "t": 92.659
+    },
+    {
+     "w": "notes",
+     "t": 93.139
+    },
+    {
+     "w": "and",
+     "t": 93.939
+    },
+    {
+     "w": "click",
+     "t": 94.179
+    },
+    {
+     "w": "any",
+     "t": 94.659
+    },
+    {
+     "w": "swatch",
+     "t": 94.979
+    },
+    {
+     "w": "to",
+     "t": 95.459
+    },
+    {
+     "w": "copy",
+     "t": 95.619
+    },
+    {
+     "w": "its",
+     "t": 95.939
+    },
+    {
+     "w": "hex",
+     "t": 96.099
+    },
+    {
+     "w": "code",
+     "t": 96.499
+    },
+    {
+     "w": "into",
+     "t": 97.059
+    },
+    {
+     "w": "your",
+     "t": 97.299
+    },
+    {
+     "w": "grade",
+     "t": 97.539
+    },
+    {
+     "w": "or",
+     "t": 98.419
+    },
+    {
+     "w": "your",
+     "t": 98.659
+    },
+    {
+     "w": "design",
+     "t": 98.899
+    },
+    {
+     "w": "deck.",
+     "t": 99.299
+    },
+    {
+     "w": "Then",
+     "t": 100.419
+    },
+    {
+     "w": "check",
+     "t": 100.739
+    },
+    {
+     "w": "the",
+     "t": 101.139
+    },
+    {
+     "w": "palette",
+     "t": 101.299
+    },
+    {
+     "w": "structure",
+     "t": 101.859
+    },
+    {
+     "w": "and",
+     "t": 102.339
+    },
+    {
+     "w": "the",
+     "t": 102.579
+    },
+    {
+     "w": "narrative",
+     "t": 102.739
+    },
+    {
+     "w": "devices",
+     "t": 103.379
+    },
+    {
+     "w": "so",
+     "t": 104.579
+    },
+    {
+     "w": "the",
+     "t": 104.979
+    },
+    {
+     "w": "color",
+     "t": 105.219
+    },
+    {
+     "w": "has",
+     "t": 105.699
+    },
+    {
+     "w": "somewhere",
+     "t": 105.939
+    },
+    {
+     "w": "to",
+     "t": 106.419
+    },
+    {
+     "w": "go",
+     "t": 106.659
+    },
+    {
+     "w": "across",
+     "t": 106.979
+    },
+    {
+     "w": "the",
+     "t": 107.299
+    },
+    {
+     "w": "film.",
+     "t": 107.459
+    }
+   ],
+   "hyp": [
+    {
+     "w": "Here's",
+     "t": 82.019
+    },
+    {
+     "w": "how",
+     "t": 82.419
+    },
+    {
+     "w": "to",
+     "t": 82.579
+    },
+    {
+     "w": "use",
+     "t": 82.739
+    },
+    {
+     "w": "it",
+     "t": 82.979
+    },
+    {
+     "w": "on",
+     "t": 83.219
+    },
+    {
+     "w": "a",
+     "t": 83.459
+    },
+    {
+     "w": "project.",
+     "t": 83.619
+    },
+    {
+     "w": "Start",
+     "t": 84.739
+    },
+    {
+     "w": "with",
+     "t": 85.059
+    },
+    {
+     "w": "the",
+     "t": 85.299
+    },
+    {
+     "w": "feeling",
+     "t": 85.459
+    },
+    {
+     "w": "your",
+     "t": 85.859
+    },
+    {
+     "w": "scene",
+     "t": 86.179
+    },
+    {
+     "w": "needs",
+     "t": 86.739
+    },
+    {
+     "w": "or",
+     "t": 87.619
+    },
+    {
+     "w": "a",
+     "t": 87.859
+    },
+    {
+     "w": "film",
+     "t": 88.019
+    },
+    {
+     "w": "you",
+     "t": 88.419
+    },
+    {
+     "w": "admire",
+     "t": 88.579
+    },
+    {
+     "w": "and",
+     "t": 89.299
+    },
+    {
+     "w": "filter",
+     "t": 89.539
+    },
+    {
+     "w": "for",
+     "t": 90.019
+    },
+    {
+     "w": "it.",
+     "t": 90.179
+    },
+    {
+     "w": "Open",
+     "t": 90.579
+    },
+    {
+     "w": "the",
+     "t": 90.899
+    },
+    {
+     "w": "hue,",
+     "t": 91.139
+    },
+    {
+     "w": "read",
+     "t": 92.179
+    },
+    {
+     "w": "the",
+     "t": 92.499
+    },
+    {
+     "w": "craft",
+     "t": 92.659
+    },
+    {
+     "w": "notes",
+     "t": 93.139
+    },
+    {
+     "w": "and",
+     "t": 93.939
+    },
+    {
+     "w": "click",
+     "t": 94.179
+    },
+    {
+     "w": "any",
+     "t": 94.659
+    },
+    {
+     "w": "swatch",
+     "t": 94.979
+    },
+    {
+     "w": "to",
+     "t": 95.459
+    },
+    {
+     "w": "copy",
+     "t": 95.619
+    },
+    {
+     "w": "its",
+     "t": 95.939
+    },
+    {
+     "w": "hex",
+     "t": 96.099
+    },
+    {
+     "w": "code",
+     "t": 96.499
+    },
+    {
+     "w": "into",
+     "t": 97.059
+    },
+    {
+     "w": "your",
+     "t": 97.299
+    },
+    {
+     "w": "grade",
+     "t": 97.539
+    },
+    {
+     "w": "or",
+     "t": 98.419
+    },
+    {
+     "w": "your",
+     "t": 98.659
+    },
+    {
+     "w": "design",
+     "t": 98.899
+    },
+    {
+     "w": "deck.",
+     "t": 99.299
+    },
+    {
+     "w": "Then",
+     "t": 100.419
+    },
+    {
+     "w": "check",
+     "t": 100.739
+    },
+    {
+     "w": "the",
+     "t": 101.139
+    },
+    {
+     "w": "palette",
+     "t": 101.299
+    },
+    {
+     "w": "structure",
+     "t": 101.859
+    },
+    {
+     "w": "and",
+     "t": 102.339
+    },
+    {
+     "w": "the",
+     "t": 102.579
+    },
+    {
+     "w": "narrative",
+     "t": 102.739
+    },
+    {
+     "w": "devices.",
+     "t": 103.379
+    },
+    {
+     "w": "So",
+     "t": 104.579
+    },
+    {
+     "w": "the",
+     "t": 104.979
+    },
+    {
+     "w": "color",
+     "t": 105.219
+    },
+    {
+     "w": "has",
+     "t": 105.699
+    },
+    {
+     "w": "somewhere",
+     "t": 105.939
+    },
+    {
+     "w": "to",
+     "t": 106.419
+    },
+    {
+     "w": "go",
+     "t": 106.659
+    },
+    {
+     "w": "across",
+     "t": 106.979
+    },
+    {
+     "w": "the",
+     "t": 107.299
+    },
+    {
+     "w": "film.",
+     "t": 107.459
+    }
+   ],
+   "asr": "Here's how to use it on a project. Start with the feeling your scene needs or a film you admire and filter for it. Open the hue, read the craft notes and click any swatch to copy its hex code into your grade or your design deck. Then check the palette structure and the narrative devices. So the color has somewhere to go across the film.",
+   "acc": 1.0,
+   "take": "r"
+  },
+  {
+   "id": "c9",
+   "text": "Three tips. Pick one color to carry the story, and hold it back until it matters. Test your palette in the world your film lives in, not in theory. And use the readings to brief your team, so the D.P., designer and colorist share one language.",
+   "start": 109.123,
+   "end": 127.334,
+   "words": [
+    {
+     "w": "Three",
+     "t": 109.363
+    },
+    {
+     "w": "tips.",
+     "t": 109.684
+    },
+    {
+     "w": "Pick",
+     "t": 110.643
+    },
+    {
+     "w": "one",
+     "t": 111.043
+    },
+    {
+     "w": "color",
+     "t": 111.283
+    },
+    {
+     "w": "to",
+     "t": 111.683
+    },
+    {
+     "w": "carry",
+     "t": 111.844
+    },
+    {
+     "w": "the",
+     "t": 112.163
+    },
+    {
+     "w": "story",
+     "t": 112.403
+    },
+    {
+     "w": "and",
+     "t": 113.283
+    },
+    {
+     "w": "hold",
+     "t": 113.524
+    },
+    {
+     "w": "it",
+     "t": 113.843
+    },
+    {
+     "w": "back",
+     "t": 114.004
+    },
+    {
+     "w": "until",
+     "t": 114.243
+    },
+    {
+     "w": "it",
+     "t": 114.564
+    },
+    {
+     "w": "matters.",
+     "t": 114.723
+    },
+    {
+     "w": "Test",
+     "t": 115.604
+    },
+    {
+     "w": "your",
+     "t": 116.003
+    },
+    {
+     "w": "palette",
+     "t": 116.243
+    },
+    {
+     "w": "in",
+     "t": 117.123
+    },
+    {
+     "w": "the",
+     "t": 117.363
+    },
+    {
+     "w": "world",
+     "t": 117.523
+    },
+    {
+     "w": "your",
+     "t": 117.763
+    },
+    {
+     "w": "film",
+     "t": 117.924
+    },
+    {
+     "w": "lives",
+     "t": 118.323
+    },
+    {
+     "w": "in",
+     "t": 118.643
+    },
+    {
+     "w": "not",
+     "t": 118.964
+    },
+    {
+     "w": "in",
+     "t": 119.203
+    },
+    {
+     "w": "theory.",
+     "t": 119.443
+    },
+    {
+     "w": "And",
+     "t": 120.163
+    },
+    {
+     "w": "use",
+     "t": 120.403
+    },
+    {
+     "w": "the",
+     "t": 120.723
+    },
+    {
+     "w": "readings",
+     "t": 120.883
+    },
+    {
+     "w": "to",
+     "t": 121.443
+    },
+    {
+     "w": "brief",
+     "t": 121.603
+    },
+    {
+     "w": "your",
+     "t": 122.243
+    },
+    {
+     "w": "team",
+     "t": 122.403
+    },
+    {
+     "w": "so",
+     "t": 123.203
+    },
+    {
+     "w": "the",
+     "t": 123.363
+    },
+    {
+     "w": "D.P.",
+     "t": 123.603
+    },
+    {
+     "w": "designer",
+     "t": 125.203
+    },
+    {
+     "w": "and",
+     "t": 125.763
+    },
+    {
+     "w": "colorist",
+     "t": 125.843
+    },
+    {
+     "w": "share",
+     "t": 126.403
+    },
+    {
+     "w": "one",
+     "t": 126.644
+    },
+    {
+     "w": "language.",
+     "t": 126.804
+    }
+   ],
+   "hyp": [
+    {
+     "w": "Three",
+     "t": 109.363
+    },
+    {
+     "w": "tips.",
+     "t": 109.684
+    },
+    {
+     "w": "Pick",
+     "t": 110.643
+    },
+    {
+     "w": "one",
+     "t": 111.043
+    },
+    {
+     "w": "color",
+     "t": 111.283
+    },
+    {
+     "w": "to",
+     "t": 111.683
+    },
+    {
+     "w": "carry",
+     "t": 111.844
+    },
+    {
+     "w": "the",
+     "t": 112.163
+    },
+    {
+     "w": "story",
+     "t": 112.403
+    },
+    {
+     "w": "and",
+     "t": 113.283
+    },
+    {
+     "w": "hold",
+     "t": 113.524
+    },
+    {
+     "w": "it",
+     "t": 113.843
+    },
+    {
+     "w": "back",
+     "t": 114.004
+    },
+    {
+     "w": "until",
+     "t": 114.243
+    },
+    {
+     "w": "it",
+     "t": 114.564
+    },
+    {
+     "w": "matters.",
+     "t": 114.723
+    },
+    {
+     "w": "Test",
+     "t": 115.604
+    },
+    {
+     "w": "your",
+     "t": 116.003
+    },
+    {
+     "w": "palette",
+     "t": 116.243
+    },
+    {
+     "w": "in",
+     "t": 117.123
+    },
+    {
+     "w": "the",
+     "t": 117.363
+    },
+    {
+     "w": "world",
+     "t": 117.523
+    },
+    {
+     "w": "your",
+     "t": 117.763
+    },
+    {
+     "w": "film",
+     "t": 117.924
+    },
+    {
+     "w": "lives",
+     "t": 118.323
+    },
+    {
+     "w": "in,",
+     "t": 118.643
+    },
+    {
+     "w": "not",
+     "t": 118.964
+    },
+    {
+     "w": "in",
+     "t": 119.203
+    },
+    {
+     "w": "theory.",
+     "t": 119.443
+    },
+    {
+     "w": "And",
+     "t": 120.163
+    },
+    {
+     "w": "use",
+     "t": 120.403
+    },
+    {
+     "w": "the",
+     "t": 120.723
+    },
+    {
+     "w": "readings",
+     "t": 120.883
+    },
+    {
+     "w": "to",
+     "t": 121.443
+    },
+    {
+     "w": "brief",
+     "t": 121.603
+    },
+    {
+     "w": "your",
+     "t": 122.243
+    },
+    {
+     "w": "team.",
+     "t": 122.403
+    },
+    {
+     "w": "So",
+     "t": 123.203
+    },
+    {
+     "w": "the",
+     "t": 123.363
+    },
+    {
+     "w": "DP",
+     "t": 123.603
+    },
+    {
+     "w": "designer",
+     "t": 125.203
+    },
+    {
+     "w": "and",
+     "t": 125.763
+    },
+    {
+     "w": "colorist",
+     "t": 125.843
+    },
+    {
+     "w": "share",
+     "t": 126.403
+    },
+    {
+     "w": "one",
+     "t": 126.644
+    },
+    {
+     "w": "language.",
+     "t": 126.804
+    }
+   ],
+   "asr": "Three tips. Pick one color to carry the story and hold it back until it matters. Test your palette in the world your film lives in, not in theory. And use the readings to brief your team. So the DP designer and colorist share one language.",
+   "acc": 0.968,
+   "take": "r"
+  },
+  {
+   "id": "c10",
+   "text": "It's free on the web. On Android, install it from Chrome, or download the app. On iPhone, open it in Safari and add it to your home screen. Once it's on your device, it works fully offline: on set, in class, anywhere. On your phone, just tap a frame, and swipe.",
+   "start": 128.434,
+   "end": 148.43,
+   "words": [
+    {
+     "w": "It's",
+     "t": 128.434
+    },
+    {
+     "w": "free",
+     "t": 128.834
+    },
+    {
+     "w": "on",
+     "t": 129.234
+    },
+    {
+     "w": "the",
+     "t": 129.394
+    },
+    {
+     "w": "web.",
+     "t": 129.554
+    },
+    {
+     "w": "On",
+     "t": 130.354
+    },
+    {
+     "w": "Android",
+     "t": 130.594
+    },
+    {
+     "w": "install",
+     "t": 131.474
+    },
+    {
+     "w": "it",
+     "t": 131.954
+    },
+    {
+     "w": "from",
+     "t": 132.114
+    },
+    {
+     "w": "Chrome",
+     "t": 132.274
+    },
+    {
+     "w": "or",
+     "t": 133.074
+    },
+    {
+     "w": "download",
+     "t": 133.314
+    },
+    {
+     "w": "the",
+     "t": 133.874
+    },
+    {
+     "w": "app.",
+     "t": 134.034
+    },
+    {
+     "w": "On",
+     "t": 134.354
+    },
+    {
+     "w": "iPhone",
+     "t": 134.594
+    },
+    {
+     "w": "open",
+     "t": 135.714
+    },
+    {
+     "w": "it",
+     "t": 136.114
+    },
+    {
+     "w": "in",
+     "t": 136.274
+    },
+    {
+     "w": "Safari",
+     "t": 136.434
+    },
+    {
+     "w": "and",
+     "t": 137.474
+    },
+    {
+     "w": "add",
+     "t": 137.714
+    },
+    {
+     "w": "it",
+     "t": 137.954
+    },
+    {
+     "w": "to",
+     "t": 138.114
+    },
+    {
+     "w": "your",
+     "t": 138.274
+    },
+    {
+     "w": "home",
+     "t": 138.514
+    },
+    {
+     "w": "screen.",
+     "t": 138.834
+    },
+    {
+     "w": "Once",
+     "t": 139.554
+    },
+    {
+     "w": "it's",
+     "t": 139.874
+    },
+    {
+     "w": "on",
+     "t": 140.114
+    },
+    {
+     "w": "your",
+     "t": 140.274
+    },
+    {
+     "w": "device",
+     "t": 140.354
+    },
+    {
+     "w": "it",
+     "t": 140.914
+    },
+    {
+     "w": "works",
+     "t": 141.074
+    },
+    {
+     "w": "fully",
+     "t": 141.394
+    },
+    {
+     "w": "offline",
+     "t": 141.794
+    },
+    {
+     "w": "on",
+     "t": 142.674
+    },
+    {
+     "w": "set",
+     "t": 142.994
+    },
+    {
+     "w": "in",
+     "t": 143.394
+    },
+    {
+     "w": "class",
+     "t": 143.634
+    },
+    {
+     "w": "anywhere.",
+     "t": 144.434
+    },
+    {
+     "w": "On",
+     "t": 145.394
+    },
+    {
+     "w": "your",
+     "t": 145.554
+    },
+    {
+     "w": "phone",
+     "t": 145.714
+    },
+    {
+     "w": "just",
+     "t": 146.354
+    },
+    {
+     "w": "tap",
+     "t": 146.514
+    },
+    {
+     "w": "a",
+     "t": 146.834
+    },
+    {
+     "w": "frame",
+     "t": 147.074
+    },
+    {
+     "w": "and",
+     "t": 147.634
+    },
+    {
+     "w": "swipe.",
+     "t": 147.874
+    }
+   ],
+   "hyp": [
+    {
+     "w": "It's",
+     "t": 128.434
+    },
+    {
+     "w": "free",
+     "t": 128.834
+    },
+    {
+     "w": "on",
+     "t": 129.234
+    },
+    {
+     "w": "the",
+     "t": 129.394
+    },
+    {
+     "w": "web",
+     "t": 129.554
+    },
+    {
+     "w": "on",
+     "t": 130.354
+    },
+    {
+     "w": "Android.",
+     "t": 130.594
+    },
+    {
+     "w": "Install",
+     "t": 131.474
+    },
+    {
+     "w": "it",
+     "t": 131.954
+    },
+    {
+     "w": "from",
+     "t": 132.114
+    },
+    {
+     "w": "Chrome",
+     "t": 132.274
+    },
+    {
+     "w": "or",
+     "t": 133.074
+    },
+    {
+     "w": "download",
+     "t": 133.314
+    },
+    {
+     "w": "the",
+     "t": 133.874
+    },
+    {
+     "w": "app",
+     "t": 134.034
+    },
+    {
+     "w": "on",
+     "t": 134.354
+    },
+    {
+     "w": "iPhone.",
+     "t": 134.594
+    },
+    {
+     "w": "Open",
+     "t": 135.714
+    },
+    {
+     "w": "it",
+     "t": 136.114
+    },
+    {
+     "w": "in",
+     "t": 136.274
+    },
+    {
+     "w": "Safari",
+     "t": 136.434
+    },
+    {
+     "w": "and",
+     "t": 137.474
+    },
+    {
+     "w": "add",
+     "t": 137.714
+    },
+    {
+     "w": "it",
+     "t": 137.954
+    },
+    {
+     "w": "to",
+     "t": 138.114
+    },
+    {
+     "w": "your",
+     "t": 138.274
+    },
+    {
+     "w": "home",
+     "t": 138.514
+    },
+    {
+     "w": "screen.",
+     "t": 138.834
+    },
+    {
+     "w": "Once",
+     "t": 139.554
+    },
+    {
+     "w": "it's",
+     "t": 139.874
+    },
+    {
+     "w": "on",
+     "t": 140.114
+    },
+    {
+     "w": "your",
+     "t": 140.274
+    },
+    {
+     "w": "device,",
+     "t": 140.354
+    },
+    {
+     "w": "it",
+     "t": 140.914
+    },
+    {
+     "w": "works",
+     "t": 141.074
+    },
+    {
+     "w": "fully",
+     "t": 141.394
+    },
+    {
+     "w": "offline,",
+     "t": 141.794
+    },
+    {
+     "w": "on",
+     "t": 142.674
+    },
+    {
+     "w": "set,",
+     "t": 142.994
+    },
+    {
+     "w": "in",
+     "t": 143.394
+    },
+    {
+     "w": "class,",
+     "t": 143.634
+    },
+    {
+     "w": "anywhere.",
+     "t": 144.434
+    },
+    {
+     "w": "On",
+     "t": 145.394
+    },
+    {
+     "w": "your",
+     "t": 145.554
+    },
+    {
+     "w": "phone,",
+     "t": 145.714
+    },
+    {
+     "w": "just",
+     "t": 146.354
+    },
+    {
+     "w": "tap",
+     "t": 146.514
+    },
+    {
+     "w": "a",
+     "t": 146.834
+    },
+    {
+     "w": "frame",
+     "t": 147.074
+    },
+    {
+     "w": "and",
+     "t": 147.634
+    },
+    {
+     "w": "swipe.",
+     "t": 147.874
+    }
+   ],
+   "asr": "It's free on the web on Android. Install it from Chrome or download the app on iPhone. Open it in Safari and add it to your home screen. Once it's on your device, it works fully offline, on set, in class, anywhere. On your phone, just tap a frame and swipe.",
+   "acc": 1.0,
+   "take": "r"
+  },
+  {
+   "id": "c11",
+   "text": "Colored Lens. See what your colors are saying.",
+   "start": 149.43,
+   "end": 152.534,
+   "words": [
+    {
+     "w": "Colored",
+     "t": 149.67
+    },
+    {
+     "w": "Lens.",
+     "t": 150.15
+    },
+    {
+     "w": "See",
+     "t": 151.03
+    },
+    {
+     "w": "what",
+     "t": 151.27
+    },
+    {
+     "w": "your",
+     "t": 151.51
+    },
+    {
+     "w": "colors",
+     "t": 151.67
+    },
+    {
+     "w": "are",
+     "t": 151.99
+    },
+    {
+     "w": "saying.",
+     "t": 152.15
+    }
+   ],
+   "hyp": [
+    {
+     "w": "Colored",
+     "t": 149.67
+    },
+    {
+     "w": "lens.",
+     "t": 150.15
+    },
+    {
+     "w": "See",
+     "t": 151.03
+    },
+    {
+     "w": "what",
+     "t": 151.27
+    },
+    {
+     "w": "your",
+     "t": 151.51
+    },
+    {
+     "w": "colours",
+     "t": 151.67
+    },
+    {
+     "w": "are",
+     "t": 151.99
+    },
+    {
+     "w": "saying.",
+     "t": 152.15
+    }
+   ],
+   "asr": "Colored lens. See what your colours are saying.",
+   "acc": 0.875,
+   "take": "r"
+  }
+ ]
+}

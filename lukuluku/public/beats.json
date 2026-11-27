@@ -1,0 +1,954 @@
+{
+ "light": 75,
+ "falls": 125,
+ "hides": 163,
+ "says": 204,
+ "person": 217,
+ "standing": 232,
+ "in_it": 249,
+ "iris_out": 263,
+ "title": 291,
+ "lookLab": 333,
+ "realFaces": 424,
+ "before": 454,
+ "frame": 487,
+ "act2": 525,
+ "every": 530,
+ "choices": 566,
+ "set": 601,
+ "theLight": 627,
+ "theLens": 704,
+ "theAir": 737,
+ "rendered": 772,
+ "hundreds": 824,
+ "then": 876,
+ "after": 917,
+ "vintage": 957,
+ "mist": 1000,
+ "print": 1024,
+ "thirty": 1065,
+ "seventeen": 1129,
+ "eleven": 1199,
+ "sixty": 1265,
+ "vhs": 1313,
+ "gradeThen": 1352,
+ "grade": 1372,
+ "gradeEnd": 1425,
+ "act3": 1452,
+ "code": 1476,
+ "loud": 1508,
+ "hand": 1537,
+ "lut": 1600,
+ "orAI": 1631,
+ "prompt": 1683,
+ "sameFace": 1729,
+ "sameLight": 1757,
+ "everyFilm": 1783,
+ "imagine": 1803,
+ "endIris": 1822,
+ "endTitle": 1880,
+ "free": 1912,
+ "android": 1951,
+ "total": 2044,
+ "fps": 30,
+ "words": [
+  {
+   "w": "Every",
+   "f": 20,
+   "line": "a1"
+  },
+  {
+   "w": "film",
+   "f": 26,
+   "line": "a1"
+  },
+  {
+   "w": "begins",
+   "f": 32,
+   "line": "a1"
+  },
+  {
+   "w": "as",
+   "f": 41,
+   "line": "a1"
+  },
+  {
+   "w": "a",
+   "f": 46,
+   "line": "a1"
+  },
+  {
+   "w": "decision",
+   "f": 47,
+   "line": "a1"
+  },
+  {
+   "w": "about",
+   "f": 67,
+   "line": "a1"
+  },
+  {
+   "w": "light.",
+   "f": 76,
+   "line": "a1"
+  },
+  {
+   "w": "Where",
+   "f": 114,
+   "line": "a2"
+  },
+  {
+   "w": "it",
+   "f": 121,
+   "line": "a2"
+  },
+  {
+   "w": "falls.",
+   "f": 126,
+   "line": "a2"
+  },
+  {
+   "w": "What",
+   "f": 155,
+   "line": "a3"
+  },
+  {
+   "w": "it",
+   "f": 160,
+   "line": "a3"
+  },
+  {
+   "w": "hides.",
+   "f": 164,
+   "line": "a3"
+  },
+  {
+   "w": "And",
+   "f": 196,
+   "line": "a4"
+  },
+  {
+   "w": "what",
+   "f": 199,
+   "line": "a4"
+  },
+  {
+   "w": "it",
+   "f": 203,
+   "line": "a4"
+  },
+  {
+   "w": "says",
+   "f": 205,
+   "line": "a4"
+  },
+  {
+   "w": "about",
+   "f": 209,
+   "line": "a4"
+  },
+  {
+   "w": "the",
+   "f": 215,
+   "line": "a4"
+  },
+  {
+   "w": "person",
+   "f": 218,
+   "line": "a4"
+  },
+  {
+   "w": "standing",
+   "f": 233,
+   "line": "a4"
+  },
+  {
+   "w": "in",
+   "f": 250,
+   "line": "a4"
+  },
+  {
+   "w": "it.",
+   "f": 254,
+   "line": "a4"
+  },
+  {
+   "w": "Lukuluku",
+   "f": 292,
+   "line": "a5"
+  },
+  {
+   "w": "is",
+   "f": 325,
+   "line": "a5"
+  },
+  {
+   "w": "a",
+   "f": 329,
+   "line": "a5"
+  },
+  {
+   "w": "look",
+   "f": 334,
+   "line": "a5"
+  },
+  {
+   "w": "lab",
+   "f": 341,
+   "line": "a5"
+  },
+  {
+   "w": "for",
+   "f": 352,
+   "line": "a5"
+  },
+  {
+   "w": "filmmakers.",
+   "f": 359,
+   "line": "a5"
+  },
+  {
+   "w": "It",
+   "f": 395,
+   "line": "a6"
+  },
+  {
+   "w": "shows",
+   "f": 399,
+   "line": "a6"
+  },
+  {
+   "w": "you",
+   "f": 407,
+   "line": "a6"
+  },
+  {
+   "w": "a",
+   "f": 411,
+   "line": "a6"
+  },
+  {
+   "w": "look",
+   "f": 414,
+   "line": "a6"
+  },
+  {
+   "w": "on",
+   "f": 419,
+   "line": "a6"
+  },
+  {
+   "w": "real",
+   "f": 425,
+   "line": "a6"
+  },
+  {
+   "w": "faces,",
+   "f": 433,
+   "line": "a6"
+  },
+  {
+   "w": "before",
+   "f": 455,
+   "line": "a6"
+  },
+  {
+   "w": "you",
+   "f": 465,
+   "line": "a6"
+  },
+  {
+   "w": "shoot",
+   "f": 470,
+   "line": "a6"
+  },
+  {
+   "w": "a",
+   "f": 476,
+   "line": "a6"
+  },
+  {
+   "w": "single",
+   "f": 479,
+   "line": "a6"
+  },
+  {
+   "w": "frame.",
+   "f": 488,
+   "line": "a6"
+  },
+  {
+   "w": "Every",
+   "f": 531,
+   "line": "b1"
+  },
+  {
+   "w": "look",
+   "f": 540,
+   "line": "b1"
+  },
+  {
+   "w": "is",
+   "f": 546,
+   "line": "b1"
+  },
+  {
+   "w": "built",
+   "f": 550,
+   "line": "b1"
+  },
+  {
+   "w": "from",
+   "f": 558,
+   "line": "b1"
+  },
+  {
+   "w": "the",
+   "f": 563,
+   "line": "b1"
+  },
+  {
+   "w": "choices",
+   "f": 567,
+   "line": "b1"
+  },
+  {
+   "w": "you",
+   "f": 582,
+   "line": "b1"
+  },
+  {
+   "w": "make",
+   "f": 587,
+   "line": "b1"
+  },
+  {
+   "w": "on",
+   "f": 596,
+   "line": "b1"
+  },
+  {
+   "w": "set.",
+   "f": 602,
+   "line": "b1"
+  },
+  {
+   "w": "The",
+   "f": 625,
+   "line": "b2"
+  },
+  {
+   "w": "light.",
+   "f": 628,
+   "line": "b2"
+  },
+  {
+   "w": "The",
+   "f": 698,
+   "line": "b3"
+  },
+  {
+   "w": "lens.",
+   "f": 705,
+   "line": "b3"
+  },
+  {
+   "w": "The",
+   "f": 732,
+   "line": "b4"
+  },
+  {
+   "w": "air.",
+   "f": 738,
+   "line": "b4"
+  },
+  {
+   "w": "Those",
+   "f": 765,
+   "line": "b5"
+  },
+  {
+   "w": "are",
+   "f": 770,
+   "line": "b5"
+  },
+  {
+   "w": "rendered",
+   "f": 773,
+   "line": "b5"
+  },
+  {
+   "w": "for",
+   "f": 782,
+   "line": "b5"
+  },
+  {
+   "w": "real,",
+   "f": 787,
+   "line": "b5"
+  },
+  {
+   "w": "in",
+   "f": 800,
+   "line": "b5"
+  },
+  {
+   "w": "Blender.",
+   "f": 804,
+   "line": "b5"
+  },
+  {
+   "w": "Hundreds",
+   "f": 825,
+   "line": "b5"
+  },
+  {
+   "w": "of",
+   "f": 837,
+   "line": "b5"
+  },
+  {
+   "w": "plates.",
+   "f": 840,
+   "line": "b5"
+  },
+  {
+   "w": "Then",
+   "f": 877,
+   "line": "b6"
+  },
+  {
+   "w": "everything",
+   "f": 891,
+   "line": "b6"
+  },
+  {
+   "w": "that",
+   "f": 901,
+   "line": "b6"
+  },
+  {
+   "w": "happens",
+   "f": 905,
+   "line": "b6"
+  },
+  {
+   "w": "after",
+   "f": 918,
+   "line": "b6"
+  },
+  {
+   "w": "the",
+   "f": 927,
+   "line": "b6"
+  },
+  {
+   "w": "camera.",
+   "f": 930,
+   "line": "b6"
+  },
+  {
+   "w": "Vintage",
+   "f": 958,
+   "line": "b7"
+  },
+  {
+   "w": "glass.",
+   "f": 969,
+   "line": "b7"
+  },
+  {
+   "w": "Mist.",
+   "f": 1001,
+   "line": "b7"
+  },
+  {
+   "w": "Print",
+   "f": 1025,
+   "line": "b7"
+  },
+  {
+   "w": "film",
+   "f": 1035,
+   "line": "b7"
+  },
+  {
+   "w": "colour.",
+   "f": 1045,
+   "line": "b7"
+  },
+  {
+   "w": "Thirty",
+   "f": 1066,
+   "line": "b7"
+  },
+  {
+   "w": "five",
+   "f": 1074,
+   "line": "b7"
+  },
+  {
+   "w": "millimetre",
+   "f": 1081,
+   "line": "b7"
+  },
+  {
+   "w": "grain.",
+   "f": 1095,
+   "line": "b7"
+  },
+  {
+   "w": "Seventeen",
+   "f": 1130,
+   "line": "b8"
+  },
+  {
+   "w": "colour",
+   "f": 1151,
+   "line": "b8"
+  },
+  {
+   "w": "sciences.",
+   "f": 1163,
+   "line": "b8"
+  },
+  {
+   "w": "Eleven",
+   "f": 1200,
+   "line": "b9"
+  },
+  {
+   "w": "film",
+   "f": 1218,
+   "line": "b9"
+  },
+  {
+   "w": "and",
+   "f": 1227,
+   "line": "b9"
+  },
+  {
+   "w": "video",
+   "f": 1231,
+   "line": "b9"
+  },
+  {
+   "w": "stocks,",
+   "f": 1241,
+   "line": "b9"
+  },
+  {
+   "w": "from",
+   "f": 1259,
+   "line": "b9"
+  },
+  {
+   "w": "sixty",
+   "f": 1266,
+   "line": "b9"
+  },
+  {
+   "w": "five",
+   "f": 1279,
+   "line": "b9"
+  },
+  {
+   "w": "millimetre",
+   "f": 1288,
+   "line": "b9"
+  },
+  {
+   "w": "to",
+   "f": 1309,
+   "line": "b9"
+  },
+  {
+   "w": "VHS.",
+   "f": 1314,
+   "line": "b9"
+  },
+  {
+   "w": "Then",
+   "f": 1353,
+   "line": "b10"
+  },
+  {
+   "w": "grade",
+   "f": 1373,
+   "line": "b10"
+  },
+  {
+   "w": "it",
+   "f": 1379,
+   "line": "b10"
+  },
+  {
+   "w": "yourself,",
+   "f": 1382,
+   "line": "b10"
+  },
+  {
+   "w": "like",
+   "f": 1394,
+   "line": "b10"
+  },
+  {
+   "w": "a",
+   "f": 1398,
+   "line": "b10"
+  },
+  {
+   "w": "colourist",
+   "f": 1400,
+   "line": "b10"
+  },
+  {
+   "w": "would.",
+   "f": 1415,
+   "line": "b10"
+  },
+  {
+   "w": "Every",
+   "f": 1457,
+   "line": "c1"
+  },
+  {
+   "w": "look",
+   "f": 1463,
+   "line": "c1"
+  },
+  {
+   "w": "gets",
+   "f": 1468,
+   "line": "c1"
+  },
+  {
+   "w": "a",
+   "f": 1474,
+   "line": "c1"
+  },
+  {
+   "w": "code",
+   "f": 1477,
+   "line": "c1"
+  },
+  {
+   "w": "you",
+   "f": 1487,
+   "line": "c1"
+  },
+  {
+   "w": "can",
+   "f": 1489,
+   "line": "c1"
+  },
+  {
+   "w": "say",
+   "f": 1496,
+   "line": "c1"
+  },
+  {
+   "w": "out",
+   "f": 1503,
+   "line": "c1"
+  },
+  {
+   "w": "loud.",
+   "f": 1509,
+   "line": "c1"
+  },
+  {
+   "w": "Hand",
+   "f": 1538,
+   "line": "c2"
+  },
+  {
+   "w": "it",
+   "f": 1547,
+   "line": "c2"
+  },
+  {
+   "w": "to",
+   "f": 1552,
+   "line": "c2"
+  },
+  {
+   "w": "your",
+   "f": 1558,
+   "line": "c2"
+  },
+  {
+   "w": "colourist",
+   "f": 1564,
+   "line": "c2"
+  },
+  {
+   "w": "as",
+   "f": 1588,
+   "line": "c2"
+  },
+  {
+   "w": "a",
+   "f": 1596,
+   "line": "c2"
+  },
+  {
+   "w": "LUT,",
+   "f": 1601,
+   "line": "c2"
+  },
+  {
+   "w": "or",
+   "f": 1632,
+   "line": "c3"
+  },
+  {
+   "w": "to",
+   "f": 1635,
+   "line": "c3"
+  },
+  {
+   "w": "an",
+   "f": 1640,
+   "line": "c3"
+  },
+  {
+   "w": "AI",
+   "f": 1644,
+   "line": "c3"
+  },
+  {
+   "w": "model",
+   "f": 1655,
+   "line": "c3"
+  },
+  {
+   "w": "as",
+   "f": 1674,
+   "line": "c3"
+  },
+  {
+   "w": "a",
+   "f": 1681,
+   "line": "c3"
+  },
+  {
+   "w": "prompt.",
+   "f": 1684,
+   "line": "c3"
+  },
+  {
+   "w": "Same",
+   "f": 1730,
+   "line": "c4"
+  },
+  {
+   "w": "face.",
+   "f": 1737,
+   "line": "c4"
+  },
+  {
+   "w": "Same",
+   "f": 1758,
+   "line": "c4"
+  },
+  {
+   "w": "light.",
+   "f": 1765,
+   "line": "c4"
+  },
+  {
+   "w": "Every",
+   "f": 1784,
+   "line": "c4"
+  },
+  {
+   "w": "film",
+   "f": 1791,
+   "line": "c4"
+  },
+  {
+   "w": "you",
+   "f": 1798,
+   "line": "c4"
+  },
+  {
+   "w": "can",
+   "f": 1800,
+   "line": "c4"
+  },
+  {
+   "w": "imagine.",
+   "f": 1804,
+   "line": "c4"
+  },
+  {
+   "w": "Lukuluku.",
+   "f": 1881,
+   "line": "c5"
+  },
+  {
+   "w": "Free",
+   "f": 1913,
+   "line": "c5"
+  },
+  {
+   "w": "on",
+   "f": 1920,
+   "line": "c5"
+  },
+  {
+   "w": "the",
+   "f": 1923,
+   "line": "c5"
+  },
+  {
+   "w": "web,",
+   "f": 1927,
+   "line": "c5"
+  },
+  {
+   "w": "and",
+   "f": 1944,
+   "line": "c5"
+  },
+  {
+   "w": "on",
+   "f": 1947,
+   "line": "c5"
+  },
+  {
+   "w": "Android.",
+   "f": 1952,
+   "line": "c5"
+  }
+ ],
+ "lines": [
+  {
+   "id": "a1",
+   "from": 18,
+   "to": 87,
+   "text": "Every film begins as a decision about light."
+  },
+  {
+   "id": "a2",
+   "from": 114,
+   "to": 143,
+   "text": "Where it falls."
+  },
+  {
+   "id": "a3",
+   "from": 153,
+   "to": 181,
+   "text": "What it hides."
+  },
+  {
+   "id": "a4",
+   "from": 195,
+   "to": 257,
+   "text": "And what it says about the person standing in it."
+  },
+  {
+   "id": "a5",
+   "from": 290,
+   "to": 381,
+   "text": "Lukuluku is a look lab for filmmakers."
+  },
+  {
+   "id": "a6",
+   "from": 393,
+   "to": 499,
+   "text": "It shows you a look on real faces, before you shoot a single frame."
+  },
+  {
+   "id": "b1",
+   "from": 529,
+   "to": 611,
+   "text": "Every look is built from the choices you make on set."
+  },
+  {
+   "id": "b2",
+   "from": 624,
+   "to": 685,
+   "text": "The light."
+  },
+  {
+   "id": "b3",
+   "from": 694,
+   "to": 722,
+   "text": "The lens."
+  },
+  {
+   "id": "b4",
+   "from": 731,
+   "to": 749,
+   "text": "The air."
+  },
+  {
+   "id": "b5",
+   "from": 764,
+   "to": 855,
+   "text": "Those are rendered for real, in Blender. Hundreds of plates."
+  },
+  {
+   "id": "b6",
+   "from": 873,
+   "to": 950,
+   "text": "Then everything that happens after the camera."
+  },
+  {
+   "id": "b7",
+   "from": 957,
+   "to": 1109,
+   "text": "Vintage glass. Mist. Print film colour. Thirty five millimetre grain."
+  },
+  {
+   "id": "b8",
+   "from": 1127,
+   "to": 1189,
+   "text": "Seventeen colour sciences."
+  },
+  {
+   "id": "b9",
+   "from": 1198,
+   "to": 1334,
+   "text": "Eleven film and video stocks, from sixty five millimetre to VHS."
+  },
+  {
+   "id": "b10",
+   "from": 1352,
+   "to": 1425,
+   "text": "Then grade it yourself, like a colourist would."
+  },
+  {
+   "id": "c1",
+   "from": 1455,
+   "to": 1522,
+   "text": "Every look gets a code you can say out loud."
+  },
+  {
+   "id": "c2",
+   "from": 1537,
+   "to": 1621,
+   "text": "Hand it to your colourist as a LUT,"
+  },
+  {
+   "id": "c3",
+   "from": 1630,
+   "to": 1702,
+   "text": "or to an AI model as a prompt."
+  },
+  {
+   "id": "c4",
+   "from": 1729,
+   "to": 1819,
+   "text": "Same face. Same light. Every film you can imagine."
+  },
+  {
+   "id": "c5",
+   "from": 1846,
+   "to": 1966,
+   "text": "Lukuluku. Free on the web, and on Android."
+  }
+ ]
+}

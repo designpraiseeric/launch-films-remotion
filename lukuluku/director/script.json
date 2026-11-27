@@ -1,0 +1,23 @@
+[
+ {"id":"a1","act":1,"text":"Every film begins as a decision about light.","gap":0.9},
+ {"id":"a2","act":1,"text":"Where it falls.","gap":0.35},
+ {"id":"a3","act":1,"text":"What it hides.","gap":0.45},
+ {"id":"a4","act":1,"text":"And what it says about the person standing in it.","gap":1.1},
+ {"id":"a5","act":1,"text":"Lukuluku is a look lab for filmmakers.","gap":0.4},
+ {"id":"a6","act":1,"text":"It shows you a look on real faces, before you shoot a single frame.","gap":1.0},
+ {"id":"b1","act":2,"text":"Every look is built from the choices you make on set.","gap":0.45},
+ {"id":"b2","act":2,"text":"The light.","gap":0.3},
+ {"id":"b3","act":2,"text":"The lens.","gap":0.3},
+ {"id":"b4","act":2,"text":"The air.","gap":0.5},
+ {"id":"b5","act":2,"text":"Those are rendered for real, in Blender. Hundreds of plates.","gap":0.6},
+ {"id":"b6","act":2,"text":"Then everything that happens after the camera.","gap":0.25},
+ {"id":"b7","act":2,"text":"Vintage glass. Mist. Print film colour. Thirty five millimetre grain.","gap":0.6},
+ {"id":"b8","act":2,"text":"Seventeen colour sciences.","gap":0.3},
+ {"id":"b9","act":2,"text":"Eleven film and video stocks, from sixty five millimetre to VHS.","gap":0.6},
+ {"id":"b10","act":2,"text":"Then grade it yourself, like a colourist would.","gap":1.0},
+ {"id":"c1","act":3,"text":"Every look gets a code you can say out loud.","gap":0.5},
+ {"id":"c2","act":3,"text":"Hand it to your colourist as a LUT,","gap":0.3},
+ {"id":"c3","act":3,"text":"or to an AI model as a prompt.","gap":0.9},
+ {"id":"c4","act":3,"text":"Same face. Same light. Every film you can imagine.","gap":0.9},
+ {"id":"c5","act":3,"text":"Lukuluku. Free on the web, and on Android.","gap":1.6}
+]

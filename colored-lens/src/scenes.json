@@ -1,0 +1,122 @@
+[
+ {
+  "id": "hook",
+  "at": null,
+  "tr": "cut",
+  "d": 0
+ },
+ {
+  "id": "title",
+  "at": [
+   "c2",
+   "colored",
+   0,
+   -32
+  ],
+  "tr": "cut",
+  "d": 0
+ },
+ {
+  "id": "inside",
+  "at": [
+   "c3",
+   "thirteen",
+   0,
+   -16
+  ],
+  "tr": "cut",
+  "d": 0,
+  "o": [
+   1062,
+   372
+  ]
+ },
+ {
+  "id": "grounded",
+  "at": [
+   "c4",
+   "and",
+   0,
+   -8
+  ],
+  "tr": "iris",
+  "d": 16
+ },
+ {
+  "id": "extension",
+  "at": [
+   "c5",
+   "one",
+   0,
+   -10
+  ],
+  "tr": "iris",
+  "d": 14
+ },
+ {
+  "id": "refs",
+  "at": [
+   "c6",
+   "hundred",
+   0,
+   -12
+  ],
+  "tr": "wheel",
+  "d": 16
+ },
+ {
+  "id": "readings",
+  "at": [
+   "c7",
+   "every",
+   0,
+   -8
+  ],
+  "tr": "slide",
+  "d": 16
+ },
+ {
+  "id": "run",
+  "at": [
+   "c8",
+   "heres",
+   0,
+   -10
+  ],
+  "tr": "wheel",
+  "d": 16
+ },
+ {
+  "id": "tips",
+  "at": [
+   "c9",
+   "three",
+   0,
+   -10
+  ],
+  "tr": "slide",
+  "d": 16
+ },
+ {
+  "id": "getit",
+  "at": [
+   "c10",
+   "its",
+   0,
+   -10
+  ],
+  "tr": "wheel",
+  "d": 16
+ },
+ {
+  "id": "end",
+  "at": [
+   "c11",
+   "colored",
+   0,
+   -24
+  ],
+  "tr": "dot",
+  "d": 20
+ }
+]
